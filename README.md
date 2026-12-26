@@ -2,4 +2,4 @@
 
 A 2D platformer developed in Unity.
 
-- Unity source project; see the [Windows build](https://github.com/Yassir-Essabbahy/Luffiya-Game-Build) to play.
+- Unity source project; see the [Windows build](https://github.com/Yassir-Essabbahy/luffiya-windows-build) to play.
